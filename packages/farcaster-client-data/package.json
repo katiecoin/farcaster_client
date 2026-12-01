@@ -23,11 +23,11 @@
     "eventemitter3": "^5.0.1",
     "lodash": "4.18.1",
     "ox": "^0.6.3",
-    "qs": "6.14.2"
+    "qs": "6.16.1"
   },
   "peerDependencies": {
     "viem": "2.x",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@farcaster/miniapp-core": "0.6.0",
@@ -44,7 +44,7 @@
     "tsconfig": "workspace:*",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "viem": "2.39.3",
-    "zod": "^4.3.6",
+    "zod": "^4.6.6",
     "@typescript/native": "npm:typescript@^7.0.2"
   }
 }

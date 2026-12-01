@@ -67,7 +67,7 @@
     "react-native-svg": "15.15.4",
     "react-native-toast-notifications": "3.4.0",
     "tweetnacl": "^1.0.3",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
     "moment": "2.x",
@@ -95,7 +95,7 @@
     "ts-jest": "29.3.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "viem": "2.39.3",
-    "vitest": "^3.1.1",
+    "vitest": "^4.1.11",
     "wagmi": "^3.1.0",
     "@typescript/native": "npm:typescript@^7.0.2"
   }
